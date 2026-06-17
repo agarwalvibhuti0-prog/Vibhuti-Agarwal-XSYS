@@ -1,0 +1,1 @@
+document.querySelectorAll(".cards div").forEach(c=>c.addEventListener("mouseenter",()=>c.style.background="#D4A34A"));document.querySelectorAll(".cards div").forEach(c=>c.addEventListener("mouseleave",()=>c.style.background="#E8DCCB"));
